@@ -17,7 +17,7 @@ body {
   overflow-x: hidden;
   
   /* Background Image Setup */
-  background-image: url('/images/bg-dark.jpg');
+background-image: url('/KentDayagPortfolio/images/bg-dark.jpg');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
