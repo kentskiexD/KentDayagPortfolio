@@ -43,7 +43,7 @@ export const aiSamples = [
     title: "Character 3D",
     description: "3D-style character renders and turnarounds.",
     prefix: "character-3d",
-    count: 15,
+    count: 20,
     ext: "jpg",
     ready: true,
   },
